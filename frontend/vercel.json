@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/resume-api/:path*",
+      "destination": "http://ec2-65-2-137-116.ap-south-1.compute.amazonaws.com:8003/:path*"
+    }
+  ]
+}
